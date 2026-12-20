@@ -1,23 +1,25 @@
 # EurorackWaveFolder
 
-## MODUL.ARCORE panel / Rev A
+## MODUL.ARCORE panel / Rev J1 / JLCPCB
 
-This fork adds a black, copper, gold and white **WaveFolder** panel, with editable
-KiCad sources, fabrication Gerbers and a full-size fit template. The original
-module design and documentation are by [TOILmodular](https://github.com/TOILmodular/EurorackWaveFolder).
+This fork adds a **JLCPCB Gold hatch** panel: black solder mask, exposed ENIG
+gold and white silkscreen. The MODUL.ARCORE signature follows Blanks de dingue;
+**TOIL / YUSYNTH** remains visible in white on both faces. Original module
+design and documentation: [TOILmodular](https://github.com/TOILmodular/EurorackWaveFolder).
 
-<img height="420" src="PanelDesign/wavefolder-fitted.svg" alt="WaveFolder MODUL.ARCORE panel with illustrative hardware">
+<img height="420" src="PanelDesign/wavefolder-fitted.png" alt="WAVEFOLDER JLCPCB Gold hatch panel with illustrative hardware">
 
-- **Fabrication instructions:** [PanelFab](PanelFab/README.md)
-- **Fabricator upload:** [Gerber ZIP](PanelFab/release/wavefolder-panel-revA-gerbers.zip)
-- **Complete editable package:** [Project ZIP](PanelFab/wavefolder-panel-revA-project.zip)
-- **Print at 100%:** [1:1 fit template](PanelFab/release/output/pdf/wavefolder-panel-revA-1to1.pdf)
-- **Final exported layers:** [Gerber proof](PanelFab/release/wavefolder-gerber-proof.png)
-- **Interactive preview:** [Download this self-contained HTML and open it in a browser](PanelDesign/wavefolder-modularcore.html)
+- **Fabrication and ordering instructions:** [PanelFab](PanelFab/README.md)
+- **Upload this panel to JLCPCB:** [Gerber ZIP](PanelFab/release/wavefolder-panel-revJ1-gerbers.zip)
+- **Complete editable package:** [Project ZIP](PanelFab/wavefolder-panel-revJ1-project.zip)
+- **Print at 100%:** [1:1 fit template](PanelFab/release/output/pdf/wavefolder-panel-revJ1-1to1.pdf)
+- **Front and rear exported layers:** [Gerber proof](PanelFab/release/wavefolder-gerber-proof.png)
+- **Interactive preview:** [Download this HTML and open it in a browser](PanelDesign/wavefolder-modularcore.html)
 
-The fabrication release passed KiCad DRC and independent Gerber/Excellon
-readback checks. Physical fit has not been tested; check the 1:1 template
-against the actual hardware and rails before ordering.
+Rev J1 replaces the earlier clear-mask release. All hole centres, diameters and
+the outline are unchanged. KiCad DRC, Gerber/Excellon readback and plotted
+logo/credit checks pass. Check the actual hardware against the 1:1 template
+and review JLCPCB's production files before manufacture.
 
 ## Original module documentation
 
